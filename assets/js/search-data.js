@@ -438,7 +438,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=https://scholar.google.com/citations?user=xL3EShAAAAAJ&hl=en", "_blank");
+          window.open("https://scholar.google.com/citations?user=xL3EShAAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
