@@ -1,8 +1,10 @@
 ---
 layout: post
-date: June 2025
+date: May 2026
 inline: true
 related_posts: false
 ---
 
-Our paper on the effects of stretching on students' discomfort and cognitive load is accepted at the HFES Conference 2025
+I started my Ph.D. in Civil Engineering (Transportation) at [Worcester Polytechnic Institute](https://www.wpi.edu/,) under the supervision of [Dr. Lindsay Graff](https://www.wpi.edu/people/faculty/lgraff).
+
+
