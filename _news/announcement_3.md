@@ -1,8 +1,8 @@
 ---
 layout: post
-date: Jan 2024
+date: Dec 2025
 inline: true
 related_posts: false
 ---
 
-Started my masters in Industrial and Systems Engineering at [Lamar University](lamar.edu).
+I completed my masters degree in Industrial and Systems Engineering at [Lamar University](lamar.edu).
